@@ -5,6 +5,8 @@
 * fix notices introduced with PHP 8.*
 * improve `fixurl` handler
 * improve `_getDefaultUri()` function
+* updated [Parsedown](https://github.com/erusev/parsedown/) to version 1.8.0
+* updated [Parsedown-Extra](https://github.com/erusev/parsedown-extra/) to version 0.9.0
 
 ### Features
 * slighty improved `router.php` for local debugging

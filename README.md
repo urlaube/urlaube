@@ -78,7 +78,8 @@ At the moment the Urlaube CMS consists of the following system handlers that are
 * `faviconico` handles accesses to the `favicon.ico` file by returning a `204 No Content`
 * `indexphp` handles accesses to the `index.php` file by redirecting to the configured root URI
 * `robotstxt` handles accesses to the `robots.txt` file by generating a minimal file
-* `sitemapxml` handles access to the `sitemap.xml` file by generating a minimal file
+* `sitemapxml` handles accesses to the `sitemap.xml` file by generating a minimal file
+* `tdmrepjson` handles accesses to the `.well-known/tdmrep.json` file by generating a minimal file
 * `addslash` adds a trailing slash to the URI
 * `archive` provides a paginated archive feature based on the content's `Date` field
 * `author` provides a paginated author feature based on the content's `Author` field
@@ -172,6 +173,7 @@ At the moment the Urlaube CMS consists of the following system plugins that are 
 * `file` is used by system handlers to load content files
 * `hide` is used to provide a feature to hide content from certain pages
 * `markdown` is used to provide markdown support which can be disables through the `nomarkdown` field
+* `noindex` is used to send `X-Robots-Tag: noindex` HTTP headers for archives and search result pages
 * `relocate` is used to provide a relocation feature through the `Relocate` and `RelocateType` fields
 * `sticky` is used to provide a stickiness feature through the `Sticky` field
 

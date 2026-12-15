@@ -28,7 +28,7 @@
     // HELPER FUNCTIONS
 
     // check if the given $string represents a permanent redirect state
-    protected static function ispermanent($string) {
+    protected static function isPermanent($string) {
       $string = strtolower(trim($string));
 
       return ((0 === strcmp($string, "301")) ||
@@ -38,7 +38,7 @@
     }
 
     // check if the given $string represents a redirect state (in comparison to a move state)
-    protected static function isredirect($string) {
+    protected static function isRedirect($string) {
       $string = strtolower(trim($string));
 
       return ((0 === strcmp($string, "307")) ||
@@ -72,8 +72,8 @@
           if (null !== $type) {
             $type = explode(SP, $type);
             foreach ($type as $type_item) {
-              $permanent = $permanent || static::ispermanent($type_item);
-              $redirect  = $redirect || static::isredirect($type_item);
+              $permanent = $permanent || static::isPermanent($type_item);
+              $redirect  = $redirect || static::isRedirect($type_item);
             }
           }
 

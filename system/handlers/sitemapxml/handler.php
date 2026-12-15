@@ -8,7 +8,7 @@
 
     @package urlaube\urlaube
     @version 0.1a12
-    @author  Yahe <hello@yahe.sh>
+    @author  Kenny (https://weizenspr.eu/)
     @since   0.1a0
   */
 
@@ -131,7 +131,7 @@
               }
             }
 
-            print("</urlset>");
+            print("</urlset>".NL);
           }
 
           // we handled this page

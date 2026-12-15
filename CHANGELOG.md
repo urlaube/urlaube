@@ -3,25 +3,26 @@
 ## 0.1a?? (??.??.????)
 ### Bugfixes
 * fix notices introduced with PHP 8.*
-* improve `fixurl` handler
-* improve `_getDefaultUri()` function
-* updated [Parsedown](https://github.com/erusev/parsedown/) to version 1.8.0
-* updated [Parsedown-Extra](https://github.com/erusev/parsedown-extra/) to version 0.9.0
 
 ### Features
 * slighty improved `router.php` for local debugging
 * introduced `NOMARKDOWNPARAGRAPHS` to prevent the markdown plugin from creating `<p>` elements around HTML output
-* improved `hide` plugin so that is renumbers the content array after modifying it
-* improved `relocate` plugin so that is renumbers the content array after modifying it
-* updated [Parsedown](https://github.com/erusev/parsedown/) to version 1.7.4
-* updated [Parsedown-Extra](https://github.com/erusev/parsedown-extra/) to version 0.8.1
+* improved `hide` plugin so that it renumbers the content array after modifying it
+* improved `relocate` plugin so that it renumbers the content array after modifying it
 * improved `BaseHandler` to cache unfiltered content so that `FILTER_CONTENT` plugins are always executed
 * disallow AI bots via robots.txt
-* support `SEARCH` values in content to improve search results
-* elevate `SEARCH` to a recommended constant and remove `SearchHandler::SEARCH`
+* added support for `SEARCH` values in content to improve search results
+* elevated `SEARCH` to a recommended constant and remove `SearchHandler::SEARCH`
+* improved `fixurl` handler
+* improved `_getDefaultUri()` function
+* improved `robotstxt` handler to not add sitemap info when the `sitemapxml` handler is deactivated 
+* introduced `noindex` plugin to improve SEO of pages
+* introduced `tdmrepjdom` handler to return a minimal `tdmrep.json` file
 
 ### Security
 * improve default hostname parsing
+* updated [Parsedown](https://github.com/erusev/parsedown/) to version 1.8.0
+* updated [Parsedown-Extra](https://github.com/erusev/parsedown-extra/) to version 0.9.0
 
 ## 0.1a12 (22.09.2019)
 ### Bugfixes

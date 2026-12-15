@@ -8,7 +8,7 @@
 
     @package urlaube\urlaube
     @version 0.1a12
-    @author  Yahe <hello@yahe.sh>
+    @author  Kenny (https://weizenspr.eu/)
     @since   0.1a4
   */
 

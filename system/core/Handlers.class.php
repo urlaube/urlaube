@@ -9,7 +9,7 @@
 
     @package urlaube\urlaube
     @version 0.1a12
-    @author  Yahe <hello@yahe.sh>
+    @author  Kenny (https://weizenspr.eu/)
     @since   0.1a0
   */
 
@@ -39,6 +39,22 @@
 
     public static function getActive() {
       return static::$active;
+    }
+
+    public static function isRegistered($entity) {
+      $result = false;
+
+      // search for entity in registered handlers
+      foreach (static::$handlers as $handlers_item) {
+        $result = (value($handlers_item, static::ENTITY) === $entity);
+
+        // we found the entity
+        if ($result) {
+          break;
+        }
+      }
+
+      return $result;
     }
 
     // RUNTIME FUNCTIONS

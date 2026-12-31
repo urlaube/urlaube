@@ -63,10 +63,11 @@
           // return a minimalistic robots.txt,
           // additional source considered: https://robotstxt.com/ai
           print(fhtml("User-agent: *".NL.
-                      "Disallow:".NL.
                       "DisallowAITraining: /".NL.
                       "Content-Signal: search=yes, ai-input=no, ai-train=no".NL.
                       "Content-Usage: train-ai=n".NL.
+                      "DisallowAITraining: /".NL.
+                      "Disallow:".NL.
                       NL.
                       "User-Agent: __usage_ai-training".NL.
                       "Disallow: /".NL.

@@ -69,7 +69,7 @@
                       "Content-Usage: train-ai=n".NL.
                       NL.
                       "User-Agent: __usage_ai-training".NL.
-                      "Disallow: /".
+                      "Disallow: /".NL.
                       NL.
                       "User-agent: AddSearchBot".NL.
                       "User-agent: AI2Bot".NL.
